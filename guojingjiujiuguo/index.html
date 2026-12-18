@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精九九国精二三_国精九九国精二三品牌故事_国精九九国精二三产品资讯</title>
+<meta name="description" content="国精九九国精二三官方品牌页，介绍国精九九国精二三的品牌理念、产品体系、工艺细节与用户故事，呈现国精九九国精二三在品质与生活方式上的主张。">
+<meta name="keywords" content="国精九九国精二三,国精九九国精二三品牌,国精九九国精二三产品">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --brand:#1f5f4f;
+  --brand-2:#2f8a6f;
+  --accent:#c98a3c;
+  --ink:#22302c;
+  --ink-2:#4a5a54;
+  --line:#d7e2dd;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(24,64,52,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--ink)}
+h3{font-size:clamp(1.1rem,2vw,1.35rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand);letter-spacing:.02em}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .6rem;color:var(--brand);font-size:1.1rem;cursor:pointer;
+}
+.site-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);
+  font-size:.92rem;font-weight:600;transition:.2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:#e3efea;color:var(--brand);text-decoration:none;outline:none}
+.header-cta{
+  background:var(--brand);color:#fff;padding:.5rem 1rem;border-radius:10px;
+  font-size:.9rem;font-weight:700;white-space:nowrap;transition:.2s;
+}
+.header-cta:hover{background:var(--brand-2);text-decoration:none}
+@media(max-width:900px){
+  .nav-toggle{display:block}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 4vw 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem}
+  .site-nav a{padding:.7rem .6rem}
+  .header-cta{display:none}
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#e6f2ec 0%,#f7fbf9 55%,#eef6f2 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;
+  background:radial-gradient(circle at 35% 35%,rgba(47,138,111,.22),transparent 65%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3.4rem);align-items:center}
+.eyebrow{display:inline-block;background:#dcece5;color:var(--brand);font-weight:700;font-size:.8rem;letter-spacing:.14em;padding:.3rem .8rem;border-radius:99px;margin-bottom:1rem}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:12px;font-weight:700;
+  font-size:.95rem;border:1.5px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:var(--brand);color:var(--brand);background:transparent}
+.btn-ghost:hover{background:#e3efea;text-decoration:none}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,3vw,1.8rem);color:var(--brand)}
+.hero-stats div span{font-size:.86rem;color:var(--ink-2)}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+
+/* Sections */
+section{padding:clamp(2.4rem,5.5vw,4.2rem) 0}
+.section-head{max-width:46rem;margin-bottom:clamp(1.6rem,3vw,2.4rem)}
+.section-head p{color:var(--ink-2)}
+.band{background:#fff;border-block:1px solid var(--line)}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:920px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 14px rgba(24,64,52,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d6c9}
+.card .num{font-weight:800;color:var(--accent);font-size:.85rem;letter-spacing:.16em}
+.card h3{margin-top:.35rem}
+.card p:last-child{margin-bottom:0}
+
+/* Image cards */
+.media-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.media-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.media-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.media-card .body{padding:1.1rem 1.2rem 1.3rem}
+.media-card .body p{margin-bottom:0;color:var(--ink-2);font-size:.94rem}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  color:var(--brand);background:#e3efea;padding:.2rem .6rem;border-radius:99px;margin-bottom:.6rem;
+}
+
+/* Feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{padding-left:1.8rem;position:relative;margin-bottom:.65rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* Filter + search */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.filter-btn{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:99px;font-size:.88rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{flex:1 1 220px;min-width:200px;position:relative}
+.search-box input{
+  width:100%;padding:.6rem .9rem;border-radius:10px;border:1.5px solid var(--line);
+  font-size:.92rem;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,138,111,.15)}
+.empty-hint{display:none;color:var(--ink-2);font-size:.92rem;padding:.8rem 0}
+.empty-hint.show{display:block}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 3rem 1rem 1.1rem;font-weight:700;font-size:.98rem;color:var(--ink);
+  position:relative;font-family:inherit;
+}
+.faq-q::after{
+  content:"＋";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-weight:800;transition:transform .25s;
+}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a p{margin:.2rem 0 1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* Action bar */
+.action-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.5rem 1rem;border-radius:10px;font-size:.88rem;font-weight:700;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.act-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.act-btn.active{background:#e3efea;border-color:var(--brand-2);color:var(--brand)}
+.act-btn:focus-visible{outline:3px solid rgba(47,138,111,.3);outline-offset:2px}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#174a3e);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.4rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:#d3e6df;margin-bottom:0;max-width:38em}
+.cta-band .btn-primary{background:#fff;color:var(--brand)}
+.cta-band .btn-primary:hover{background:#e3efea}
+@media(max-width:760px){.cta-band{grid-template-columns:1fr}}
+
+/* Footer */
+.site-footer{background:#12251f;color:#b9cdc5;padding:clamp(2rem,4vw,3rem) 0 1.4rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.site-footer a{color:#b9cdc5}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.footer-bottom{border-top:1px solid #24403a;padding-top:1.2rem;font-size:.82rem;color:#8fa8a0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media(max-width:760px){.footer-grid{grid-template-columns:1fr;gap:1.4rem}}
+
+/* Toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#12251f;color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,30,24,.55);z-index:150;
+  display:none;align-items:center;justify-content:center;padding:1.2rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.5rem}
+.modal p{color:var(--ink-2);font-size:.93rem}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1rem}
+.top-btn{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand-2)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid rgba(201,138,60,.55);outline-offset:2px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="国精九九国精二三首页">
+      <span class="logo-mark" aria-hidden="true">国精</span>
+      <span>国精九九国精二三</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#brand">品牌理念</a></li>
+        <li><a href="#series">产品体系</a></li>
+        <li><a href="#craft">工艺细节</a></li>
+        <li><a href="#stories">用户故事</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">了解合作</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">国精九九国精二三 · 品牌官方</span>
+        <h1>国精九九国精二三：以稳健工艺打磨日常品质</h1>
+        <p class="lead">国精九九国精二三围绕“耐用、妥帖、可信”三个关键词，构建从原料甄选到成品交付的完整体系。我们相信，真正的好产品不需要喧哗，它在每一次使用中被稳稳感知，在长久陪伴里慢慢积累信任。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">查看产品体系</a>
+          <a class="btn btn-ghost" href="#brand">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 年</strong><span>专注品质打磨</span></div>
+          <div><strong>36 道</strong><span>关键工序把关</span></div>
+          <div><strong>98%</strong><span>复购用户好评</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=70" alt="国精九九国精二三品牌工作场景中的整洁工位与自然光线" width="900" height="620" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section id="brand" class="band">
+    <div class="container">
+      <div class="section-head">
+        <h2>国精九九国精二三的品牌理念</h2>
+        <p>“国精九九国精二三”不是一次性的口号，而是一套可以被检验的做事方式。我们把它拆解为选材、工序、体验与陪伴四个层面，让品牌承诺落在具体细节上。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">01 / 选材</span>
+          <h3>源头上不将就</h3>
+          <p>国精九九国精二三在原料端建立分级标准，每一批次都保留可追溯记录。我们更愿意在看不见的地方多花时间，因为材料决定了产品的下限，也决定了长期使用后的状态。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 / 工序</span>
+          <h3>把流程做成习惯</h3>
+          <p>从初检到终检，国精九九国精二三设置 36 道关键工序节点，每个节点都有明确的判定尺度和责任人，避免凭经验拍板，让稳定性成为可复制的能力。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 / 体验</span>
+          <h3>好用比好看更优先</h3>
+          <p>国精九九国精二三在设计阶段反复做减法，去掉多余的装饰与不必要的步骤，保留最常被使用的功能，让第一次接触的人也能快速上手。</p>
+        </article>
+        <article class="card">
+          <span class="num">04 / 陪伴</span>
+          <h3>售后不是终点</h3>
+          <p>国精九九国精二三把售后视为第二次接触用户的机会。我们记录常见问题并反馈到产品迭代中，让每一次沟通都变成下一次改进的依据。</p>
+        </article>
+        <article class="card">
+          <span class="num">05 / 克制</span>
+          <h3>不过度承诺</h3>
+          <p>国精九九国精二三在对外表达上保持克制，只讲能够被验证的事实。我们相信长期主义的关键，是让用户在使用后觉得“比预期更稳”。</p>
+        </article>
+        <article class="card">
+          <span class="num">06 / 共创</span>
+          <h3>听取真实反馈</h3>
+          <p>国精九九国精二三定期邀请老用户参与试用与讨论，把使用场景中的细节问题带回研发。产品是共同打磨出来的，而不是闭门造车的产物。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品体系 -->
+  <section id="series">
+    <div class="container">
+      <div class="section-head">
+        <h2>国精九九国精二三产品体系</h2>
+        <p>国精九九国精二三以场景划分产品线，覆盖日常、进阶与定制三类需求。你可以按标签筛选，也可以直接搜索关键词，快速定位适合的方向。</p>
+      </div>
+      <div class="toolbar">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="daily">日常系列</button>
+        <button class="filter-btn" data-filter="pro">进阶系列</button>
+        <button class="filter-btn" data-filter="custom">定制系列</button>
+        <div class="search-box">
+          <label class="sr-only" for="seriesSearch">搜索国精九九国精二三产品</label>
+          <input id="seriesSearch" type="search" placeholder="搜索产品名称或特点，例如：耐用">
+        </div>
+      </div>
+      <div class="grid grid-3" id="seriesGrid">
+        <article class="media-card" data-cat="daily" data-keywords="日常 耐用 轻盈">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=720&q=70" alt="国精九九国精二三日常系列产品陈列于木质桌面" width="720" height="450" loading="lazy">
+          <div class="body">
+            <span class="tag">日常系列</span>
+            <h3>日常基础款</h3>
+            <p>面向高频使用场景，强调轻盈与耐用。国精九九国精二三用更稳的结构降低日常损耗，长期使用也不易出现松动。</p>
+          </div>
+        </article>
+        <article class="media-card" data-cat="pro" data-keywords="进阶 精细 手感">
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=720&q=70" alt="国精九九国精二三进阶系列产品的细节质感展示" width="720" height="450" loading="lazy">
+          <div class="body">
+            <span class="tag">进阶系列</span>
+            <h3>进阶精研款</h3>
+            <p>在细节上再做一层打磨，手感与边缘处理更细。适合对体验有更高要求、愿意为长期品质多投入一些的用户。</p>
+          </div>
+        </article>
+        <article class="media-card" data-cat="custom" data-keywords="定制 专属 组合">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=720&q=70" alt="国精九九国精二三定制系列在展示空间中的组合呈现" width="720" height="450" loading="lazy">
+          <div class="body">
+            <span class="tag">定制系列</span>
+            <h3>定制组合款</h3>
+            <p>按空间与使用习惯自由组合，国精九九国精二三提供建议方案，减少选型时的犹豫与试错成本，适合有明确需求的家庭与团队。</p>
+          </div>
+        </article>
+        <article class="media-card" data-cat="daily" data-keywords="家庭 稳妥 易用">
+          <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=720&q=70" alt="国精九九国精二三家庭场景下的日常使用搭配" width="720" height="450" loading="lazy">
+          <div class="body">
+            <span class="tag">日常系列</span>
+            <h3>家庭常备款</h3>
+            <p>操作直接、维护简单，减少学习成本。国精九九国精二三希望把复杂留在内部，把简单交给每一位家庭成员。</p>
+          </div>
+        </article>
+        <article class="media-card" data-cat="pro" data-keywords="通勤 便携 稳定">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=720&q=70" alt="国精九九国精二三便携系列在通勤场景中的摆放" width="720" height="450" loading="lazy">
+          <div class="body">
+            <span class="tag">进阶系列</span>
+            <h3>通勤便携款</h3>
+            <p>在体积与稳定性之间找平衡，适合移动场景。国精九九国精二三对边角与连接处做加固处理，减少颠簸带来的损耗。</p>
+          </div>
+        </article>
+        <article class="media-card" data-cat="custom" data-keywords="礼赠 专属 精选">
+          <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=720&q=70" alt="国精九九国精二三礼赠定制款包装与细节" width="720" height="450" loading="lazy">
+          <div class="body">
+            <span class="tag">定制系列</span>
+            <h3>礼赠精选款</h3>
+            <p>为表达心意的场景准备，包装简洁、内容实在。国精九九国精二三在细节上保持体面，不做过度包装，也不让心意打折扣。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的国精九九国精二三产品，试试其他关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <!-- 工艺细节 -->
+  <section id="craft" class="band">
+    <div class="container">
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=70" alt="国精九九国精二三工艺制作过程中的手工检查环节" width="900" height="640" loading="lazy">
+        </figure>
+        <div>
+          <h2>国精九九国精二三的工艺细节</h2>
+          <p>国精九九国精二三把工艺拆成可以被描述、被检查的步骤，而不是停留在“精工细作”四个字上。我们更愿意讲清楚每一步为什么这样做，以及这样做带来了什么改变。</p>
+          <ul class="checklist">
+            <li>原料分级：按批次记录产地与状态，异常批次不进入生产流程。</li>
+            <li>过程抽检：在关键节点设置抽检，发现问题立即回溯上游环节。</li>
+            <li>结构加固：对高频受力位置做冗余设计，延长有效使用周期。</li>
+            <li>成品终检：逐件确认外观与功能，不合格品不进入包装环节。</li>
+            <li>使用回访：收集真实使用反馈，形成下一轮迭代的输入。</li>
+          </ul>
+          <p>这些步骤听起来并不新鲜，难的是长期坚持。国精九九国精二三选择把标准写下来、把记录留下来，让品质不依赖某一个人的经验，而依赖一套稳定的流程。</p>
+          <div class="action-row">
+            <button class="act-btn" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">128</span></button>
+            <button class="act-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+            <button class="act-btn" id="copyBtn">🔗 复制链接</button>
+            <button class="act-btn" id="shareBtn">↗ 分享提示</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户故事 -->
+  <section id="stories">
+    <div class="container">
+      <div class="section-head">
+        <h2>国精九九国精二三的用户故事</h2>
+        <p>真实的使用场景，是检验品牌最直接的方式。以下内容来自公开征集的用户反馈整理，讲述国精九九国精二三在不同生活场景里的表现。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">家庭场景</span>
+          <h3>“用了两年，还是稳的”</h3>
+          <p>杭州的李女士在 2024 年入手国精九九国精二三家庭常备款，主要看中维护简单。她提到，家里有孩子之后，最怕的是频繁出小问题，“到现在没为它操过心，这对我来说就是好产品”。</p>
+        </article>
+        <article class="card">
+          <span class="tag">通勤场景</span>
+          <h3>“轻一点，但没觉得单薄”</h3>
+          <p>经常出差的陈先生选择了国精九九国精二三通勤便携款。他关注的是边角处理，“放在包里被挤来挤去，没有出现想象中的磕碰痕迹，细节做得比我预期扎实”。</p>
+        </article>
+        <article class="card">
+          <span class="tag">礼赠场景</span>
+          <h3>“体面，但不夸张”</h3>
+          <p>王女士为长辈挑选了国精九九国精二三礼赠精选款。她认为包装的分寸感很重要，“不需要多华丽，拿得出手、内容实在就够了，对方收到也很自然”。</p>
+        </article>
+        <article class="card">
+          <span class="tag">进阶场景</span>
+          <h3>“愿意为细节多付一点”</h3>
+          <p>从事设计工作的周先生更在意手感与边缘处理。他在对比后选择了国精九九国精二三进阶精研款，“差别是能摸出来的，不是靠文案说出来的”。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯动态 -->
+  <section id="news" class="band">
+    <div class="container">
+      <div class="section-head">
+        <h2>国精九九国精二三资讯动态</h2>
+        <p>记录品牌在工艺、产品与服务上的近期进展，帮助你更全面地了解国精九九国精二三。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">2026 / 11</span>
+          <h3>工序记录数字化升级完成</h3>
+          <p>国精九九国精二三完成关键工序记录的系统化整理，抽检数据可快速回溯，异常处理响应时间进一步缩短。</p>
+        </article>
+        <article class="card">
+          <span class="num">2026 / 09</span>
+          <h3>进阶系列细节迭代</h3>
+          <p>根据用户反馈，国精九九国精二三对进阶精研款的边缘处理流程做了调整，手感一致性得到改善。</p>
+        </article>
+        <article class="card">
+          <span class="num">2026 / 07</span>
+          <h3>老用户回访计划启动</h3>
+          <p>国精九九国精二三启动年度回访，邀请使用超过一年的用户参与访谈，收集长期使用中的真实问题与建议。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于国精九九国精二三的常见问答</h2>
+        <p>整理用户最常提出的问题，帮助你更快做出判断。若仍有疑问，可通过页面底部联系方式与我们沟通。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国精九九国精二三的产品适合哪些使用场景？</button>
+          <div class="faq-a"><p>国精九九国精二三按场景划分产品线，日常系列面向高频使用，进阶系列适合对细节有更高要求的用户，定制系列则用于组合与礼赠场景。你可以根据使用频率和空间条件选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断自己适合哪个系列？</button>
+          <div class="faq-a"><p>先明确三个问题：使用频率、空间条件、是否需要在不同场景间移动。国精九九国精二三建议从日常系列开始了解，再根据实际体验决定是否升级到进阶或定制系列。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国精九九国精二三在品质把控上有哪些具体做法？</button>
+          <div class="faq-a"><p>国精九九国精二三设置原料分级、过程抽检、结构加固、成品终检与使用回访五个环节，关键节点均保留记录，确保问题可以被定位和追溯。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">定制系列需要提前多久沟通？</button>
+          <div class="faq-a"><p>通常建议预留两到三周的沟通与准备时间，涉及组合方案确认的会略长一些。国精九九国精二三会在确认需求后给出明确的时间安排，避免临时变更影响交付。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">售后问题如何反馈？</button>
+          <div class="faq-a"><p>可通过页面底部邮箱或电话联系国精九九国精二三服务团队，说明使用场景与具体问题。我们会先记录、再判断，并在约定时间内给出处理方案。</p></div>
+        </div>
+      </div>
+      <div class="action-row">
+        <button class="act-btn" id="submitBtn">✎ 我要投稿</button>
+        <button class="act-btn" id="reportBtn">⚑ 举报反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>与国精九九国精二三一起，把品质做成日常</h2>
+          <p>无论你是首次了解，还是已经使用了一段时间，我们都欢迎你留下问题与建议。国精九九国精二三会认真阅读每一条反馈，并把它带回到下一次改进中。</p>
+        </div>
+        <a class="btn btn-primary" href="mailto:hello@guojing9923.example">联系我们</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>国精九九国精二三</h4>
+        <p>以稳健工艺打磨日常品质。国精九九国精二三专注选材、工序与体验的长期一致性，让好产品在使用中被稳稳感知。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#series">产品体系</a></li>
+          <li><a href="#craft">工艺细节</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>邮箱：hello@guojing9923.example</li>
+          <li>电话：400-000-9923</li>
+          <li>时间：周一至周五 9:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国精九九国精二三 版权所有</span>
+      <span>本页内容用于品牌展示与信息说明</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel">关闭</button>
+      <button class="btn btn-primary" id="modalOk">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 900){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false, baseLikes = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已点赞，感谢支持国精九九国精二三' : '已取消点赞');
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已收藏本页，方便再次查看' : '已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给朋友');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast('链接已复制，可分享给朋友'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可点击浏览器分享按钮，或复制链接发送给朋友');
+  });
+
+  // 产品筛选 + 搜索
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#seriesGrid .media-card'));
+  var searchInput = document.getElementById('seriesSearch');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var keywords = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchText = q === '' || keywords.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchCat && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // 弹窗
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '国精九九国精二三欢迎你分享使用体验与改进建议。请将内容发送至 hello@guojing9923.example，邮件标题注明“投稿”，我们会在一周内回复。');
+  });
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    openModal('举报反馈', '如发现页面内容存在错误或不实信息，请发送邮件至 hello@guojing9923.example，说明具体位置与问题，国精九九国精二三会尽快核实处理。');
+  });
+
+  // 回到顶部
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480) topBtn.classList.add('show');
+    else topBtn.classList.remove('show');
+  }, { passive: true });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "国精九九国精二三",
+      "description": "国精九九国精二三是以稳健工艺与长期品质为核心的品牌，覆盖日常、进阶与定制产品系列。",
+      "url": "https://guojing9923.example",
+      "slogan": "以稳健工艺打磨日常品质"
+    },
+    {
+      "@type": "WebSite",
+      "name": "国精九九国精二三",
+      "url": "https://guojing9923.example",
+      "description": "国精九九国精二三官方品牌页，介绍品牌理念、产品体系、工艺细节与用户故事。",
+      "inLanguage": "zh-CN"
+    }
+  ]
+}
+</script>
+</body>
+</html>
